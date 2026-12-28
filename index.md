@@ -3,11 +3,11 @@ layout: default
 ---
 
 The cake fairy has chosen:
-  -  Abby P.
-  -  Lewis S.
-  -  Christopher H.
+  -  Thomas G.
+  -  Milo C.
+  -  Tahlia P.
 
-to bring the cake next week. See you all on Monday the 7!
+to bring the cake next week. See you all on Monday the 11!
 
 
-Updated 2026-11-23 16:48:47
+Updated 2026-12-28 20:51:35
